@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FacultyHub - Enterprise Faculty Management</title>
+    <!-- CSS Design System -->
+    <link rel="stylesheet" href="/css/style.css">
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+        <div class="logo-icon">
+            <i data-lucide="book-open" style="width: 20px; height: 20px;"></i>
+        </div>
+        <div>
+            <h2>Faculty<span>Hub</span></h2>
+            <p class="brand-subtitle">Management ERP</p>
+        </div>
+    </div>
+
+    <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <button class="nav-item active" data-page="dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Dashboard
+        </button>
+        <button class="nav-item" data-page="faculty">
+            <i data-lucide="users"></i>
+            Faculty
+        </button>
+        <button class="nav-item" data-page="departments">
+            <i data-lucide="building-2"></i>
+            Departments
+        </button>
+        <button class="nav-item" data-page="subjects">
+            <i data-lucide="graduation-cap"></i>
+            Subjects
+        </button>
+
+        <div class="nav-section-label">Academic</div>
+        <button class="nav-item" data-page="timetable">
+            <i data-lucide="calendar"></i>
+            Time Table
+        </button>
+        <button class="nav-item" data-page="attendance">
+            <i data-lucide="clipboard-check"></i>
+            Attendance
+        </button>
+        <button class="nav-item" data-page="leaves">
+            <i data-lucide="file-text"></i>
+            Leave Management
+        </button>
+    </nav>
+
+    <div class="sidebar-footer">
+        <button class="nav-item" id="logoutBtn">
+            <i data-lucide="log-out"></i>
+            Logout
+        </button>
+    </div>
+</aside>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main-content">
+    <!-- Sticky Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-left">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Sidebar">
+                <i data-lucide="menu"></i>
+            </button>
+            <div class="page-header">
+                <h1 id="pageTitle">Dashboard</h1>
+                <p id="pageSubtitle" class="page-subtitle">Overview of your faculty management</p>
+            </div>
+        </div>
+        <div class="nav-right">
+            <!-- Global Search -->
+            <div class="search-wrapper">
+                <i data-lucide="search"></i>
+                <input type="text" id="globalSearch" placeholder="Quick search faculty..." class="search-input">
+            </div>
+
+            <!-- Notifications Center -->
+            <div class="notification-wrapper">
+                <button class="notification-btn" id="notificationBtn" aria-label="View Notifications">
+                    <i data-lucide="bell"></i>
+                    <span class="notification-badge" id="notificationBadge">0</span>
+                </button>
+                <div class="notification-dropdown" id="notificationDropdown">
+                    <div class="notification-header">
+                        <span>Notifications</span>
+                        <button class="mark-all-read" id="markAllRead">Mark all read</button>
+                    </div>
+                    <div class="notification-list" id="notificationList">
+                        <!-- Loaded dynamically by JS -->
+                        <div class="empty-state-small">
+                            <p>No new notifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Avatar & Profile Dropdown -->
+            <div class="user-profile" id="userProfile">
+                <div class="user-avatar" id="userAvatar">A</div>
+                <div class="user-details">
+                    <span class="user-name" id="userName">Admin</span>
+                    <span class="user-role" id="userRole">Administrator</span>
+                </div>
+                <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content Container -->
+    <div class="page-content" id="pageContent">
+        <!-- Rendered by JavaScript module switches -->
+    </div>
+</main>
+
+<!-- Unified Modal Container -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-container">
+        <div class="modal-header">
+            <h3 id="modalTitle">Modal Title</h3>
+            <button class="modal-close" id="modalClose" aria-label="Close Modal">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="modal-body" id="modalBody">
+            <!-- Loaded dynamically by JS -->
+        </div>
+    </div>
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- JavaScript Module Libraries -->
+<script src="/js/utils.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/dashboard.js"></script>
+<script src="/js/faculty.js"></script>
+<script src="/js/departments.js"></script>
+<script src="/js/subjects.js"></script>
+<script src="/js/timetable.js"></script>
+<script src="/js/attendance.js"></script>
+<script src="/js/leave.js"></script>
+<script src="/js/app.js"></script>
+
+<script>
+    // Initialize Lucide icons on page load
+    document.addEventListener('DOMContentLoaded', () => {
+        lucide.createIcons();
+    });
+</script>
+</body>
+</html>

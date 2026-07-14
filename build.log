@@ -1,0 +1,636 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.faculty:faculty-management >-------------------
+[INFO] Building faculty-management 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ faculty-management ---
+[INFO] Deleting /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ faculty-management ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 14 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ faculty-management ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 46 source files with javac [debug release 21] to target/classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[35,13] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[39,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[43,14] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[44,14] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[45,14] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[46,14] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[51,19] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[52,19] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[53,19] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[54,19] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[57,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[78,17] cannot find symbol
+  symbol:   method setName(java.lang.String)
+  location: variable dept of type com.faculty.faculty_management.entity.Department
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[79,17] cannot find symbol
+  symbol:   method setDescription(java.lang.String)
+  location: variable dept of type com.faculty.faculty_management.entity.Department
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[82,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[106,14] cannot find symbol
+  symbol:   method setName(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[107,14] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[108,14] cannot find symbol
+  symbol:   method setPhone(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[109,14] cannot find symbol
+  symbol:   method setDesignation(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[110,14] cannot find symbol
+  symbol:   method setQualification(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[111,14] cannot find symbol
+  symbol:   method setSpecialization(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[112,14] cannot find symbol
+  symbol:   method setDepartment(com.faculty.faculty_management.entity.Department)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[113,14] cannot find symbol
+  symbol:   method setExperience(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[114,14] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[115,14] cannot find symbol
+  symbol:   method setJoiningDate(java.time.LocalDateTime)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[116,14] cannot find symbol
+  symbol:   method setAvailable(boolean)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[117,14] cannot find symbol
+  symbol:   method setAddress(java.lang.String)
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[124,18] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[125,18] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[126,18] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[127,18] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[128,18] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[131,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[169,14] cannot find symbol
+  symbol:   method setCode(java.lang.String)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[170,14] cannot find symbol
+  symbol:   method setName(java.lang.String)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[171,14] cannot find symbol
+  symbol:   method setCredits(int)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[172,14] cannot find symbol
+  symbol:   method setSemester(int)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[173,14] cannot find symbol
+  symbol:   method setDepartment(com.faculty.faculty_management.entity.Department)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[174,14] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[177,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[239,14] cannot find symbol
+  symbol:   method setDayOfWeek(java.lang.String)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[240,14] cannot find symbol
+  symbol:   method setStartTime(java.time.LocalTime)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[241,14] cannot find symbol
+  symbol:   method setEndTime(java.time.LocalTime)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[244,14] cannot find symbol
+  symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[247,14] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[249,32] cannot find symbol
+  symbol:   method getDepartment()
+  location: variable sub of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[250,14] cannot find symbol
+  symbol:   method setClassroom(java.lang.String)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[251,14] cannot find symbol
+  symbol:   method setSemester(java.lang.String)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[252,14] cannot find symbol
+  symbol:   method setSection(java.lang.String)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[255,20] cannot find symbol
+  symbol:   method getName()
+  location: variable fac of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[256,18] cannot find symbol
+  symbol:   method setSubstitute(boolean)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[258,18] cannot find symbol
+  symbol:   method setSubstituteFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[260,18] cannot find symbol
+  symbol:   method setSubstitute(boolean)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[265,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[272,15] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[273,15] cannot find symbol
+  symbol:   method setStartDate(java.time.LocalDate)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[274,15] cannot find symbol
+  symbol:   method setEndDate(java.time.LocalDate)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[275,15] cannot find symbol
+  symbol:   method setReason(java.lang.String)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[276,15] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[277,15] cannot find symbol
+  symbol:   method setApprovedBy(com.faculty.faculty_management.entity.Faculty)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[278,15] cannot find symbol
+  symbol:   method setApprovedAt(java.time.LocalDateTime)
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[283,15] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[284,15] cannot find symbol
+  symbol:   method setStartDate(java.time.LocalDate)
+  location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[285,15] cannot find symbol
+  symbol:   method setEndDate(java.time.LocalDate)
+  location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[286,15] cannot find symbol
+  symbol:   method setReason(java.lang.String)
+  location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[287,15] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[292,15] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[293,15] cannot find symbol
+  symbol:   method setStartDate(java.time.LocalDate)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[294,15] cannot find symbol
+  symbol:   method setEndDate(java.time.LocalDate)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[295,15] cannot find symbol
+  symbol:   method setReason(java.lang.String)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[296,15] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[297,15] cannot find symbol
+  symbol:   method setApprovedBy(com.faculty.faculty_management.entity.Faculty)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[298,15] cannot find symbol
+  symbol:   method setApprovedAt(java.time.LocalDateTime)
+  location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[301,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[311,18] cannot find symbol
+  symbol:   method getDayOfWeek()
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[311,57] cannot find symbol
+  symbol:   method getStartTime()
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[312,18] cannot find symbol
+  symbol:   method setSubstitute(boolean)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[313,18] cannot find symbol
+  symbol:   method setSubstituteFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[315,17] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,22] cannot find symbol
+  symbol:   method getName()
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,89] cannot find symbol
+  symbol:   method getStartDate()
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,129] cannot find symbol
+  symbol:   method getEndDate()
+  location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[334,24] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[335,24] cannot find symbol
+  symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[336,24] cannot find symbol
+  symbol:   method setDate(java.time.LocalDate)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[337,24] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[338,24] cannot find symbol
+  symbol:   method setMarkedBy(java.lang.String)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[339,24] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDate)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[352,24] cannot find symbol
+  symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[355,43] cannot find symbol
+  symbol:   method getFaculty()
+  location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[355,73] cannot find symbol
+  symbol:   method getId()
+  location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[358,24] cannot find symbol
+  symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[359,24] cannot find symbol
+  symbol:   method setDate(java.time.LocalDate)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[360,24] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[361,24] cannot find symbol
+  symbol:   method setMarkedBy(java.lang.String)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[362,24] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDate)
+  location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[367,9] cannot find symbol
+  symbol:   variable log
+  location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[383,14] cannot find symbol
+  symbol:   method setUser(com.faculty.faculty_management.entity.User)
+  location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[384,14] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[385,14] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[386,14] cannot find symbol
+  symbol:   method setType(java.lang.String)
+  location: variable n of type com.faculty.faculty_management.entity.Notification
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.006 s
+[INFO] Finished at: 2026-07-02T23:53:37+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project faculty-management: Compilation failure: Compilation failure: 
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[35,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[39,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[43,14] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[44,14] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[45,14] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[46,14] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable admin of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[51,19] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[52,19] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[53,19] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[54,19] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable adminAlias of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[57,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[78,17] cannot find symbol
+[ERROR]   symbol:   method setName(java.lang.String)
+[ERROR]   location: variable dept of type com.faculty.faculty_management.entity.Department
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[79,17] cannot find symbol
+[ERROR]   symbol:   method setDescription(java.lang.String)
+[ERROR]   location: variable dept of type com.faculty.faculty_management.entity.Department
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[82,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[106,14] cannot find symbol
+[ERROR]   symbol:   method setName(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[107,14] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[108,14] cannot find symbol
+[ERROR]   symbol:   method setPhone(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[109,14] cannot find symbol
+[ERROR]   symbol:   method setDesignation(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[110,14] cannot find symbol
+[ERROR]   symbol:   method setQualification(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[111,14] cannot find symbol
+[ERROR]   symbol:   method setSpecialization(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[112,14] cannot find symbol
+[ERROR]   symbol:   method setDepartment(com.faculty.faculty_management.entity.Department)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[113,14] cannot find symbol
+[ERROR]   symbol:   method setExperience(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[114,14] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[115,14] cannot find symbol
+[ERROR]   symbol:   method setJoiningDate(java.time.LocalDateTime)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[116,14] cannot find symbol
+[ERROR]   symbol:   method setAvailable(boolean)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[117,14] cannot find symbol
+[ERROR]   symbol:   method setAddress(java.lang.String)
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[124,18] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[125,18] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[126,18] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[127,18] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[128,18] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable fUser of type com.faculty.faculty_management.entity.User
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[131,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[169,14] cannot find symbol
+[ERROR]   symbol:   method setCode(java.lang.String)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[170,14] cannot find symbol
+[ERROR]   symbol:   method setName(java.lang.String)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[171,14] cannot find symbol
+[ERROR]   symbol:   method setCredits(int)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[172,14] cannot find symbol
+[ERROR]   symbol:   method setSemester(int)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[173,14] cannot find symbol
+[ERROR]   symbol:   method setDepartment(com.faculty.faculty_management.entity.Department)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[174,14] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[177,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[239,14] cannot find symbol
+[ERROR]   symbol:   method setDayOfWeek(java.lang.String)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[240,14] cannot find symbol
+[ERROR]   symbol:   method setStartTime(java.time.LocalTime)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[241,14] cannot find symbol
+[ERROR]   symbol:   method setEndTime(java.time.LocalTime)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[244,14] cannot find symbol
+[ERROR]   symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[247,14] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[249,32] cannot find symbol
+[ERROR]   symbol:   method getDepartment()
+[ERROR]   location: variable sub of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[250,14] cannot find symbol
+[ERROR]   symbol:   method setClassroom(java.lang.String)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[251,14] cannot find symbol
+[ERROR]   symbol:   method setSemester(java.lang.String)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[252,14] cannot find symbol
+[ERROR]   symbol:   method setSection(java.lang.String)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[255,20] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable fac of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[256,18] cannot find symbol
+[ERROR]   symbol:   method setSubstitute(boolean)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[258,18] cannot find symbol
+[ERROR]   symbol:   method setSubstituteFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[260,18] cannot find symbol
+[ERROR]   symbol:   method setSubstitute(boolean)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[265,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[272,15] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[273,15] cannot find symbol
+[ERROR]   symbol:   method setStartDate(java.time.LocalDate)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[274,15] cannot find symbol
+[ERROR]   symbol:   method setEndDate(java.time.LocalDate)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[275,15] cannot find symbol
+[ERROR]   symbol:   method setReason(java.lang.String)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[276,15] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[277,15] cannot find symbol
+[ERROR]   symbol:   method setApprovedBy(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[278,15] cannot find symbol
+[ERROR]   symbol:   method setApprovedAt(java.time.LocalDateTime)
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[283,15] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[284,15] cannot find symbol
+[ERROR]   symbol:   method setStartDate(java.time.LocalDate)
+[ERROR]   location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[285,15] cannot find symbol
+[ERROR]   symbol:   method setEndDate(java.time.LocalDate)
+[ERROR]   location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[286,15] cannot find symbol
+[ERROR]   symbol:   method setReason(java.lang.String)
+[ERROR]   location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[287,15] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable leave2 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[292,15] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[293,15] cannot find symbol
+[ERROR]   symbol:   method setStartDate(java.time.LocalDate)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[294,15] cannot find symbol
+[ERROR]   symbol:   method setEndDate(java.time.LocalDate)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[295,15] cannot find symbol
+[ERROR]   symbol:   method setReason(java.lang.String)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[296,15] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[297,15] cannot find symbol
+[ERROR]   symbol:   method setApprovedBy(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[298,15] cannot find symbol
+[ERROR]   symbol:   method setApprovedAt(java.time.LocalDateTime)
+[ERROR]   location: variable leave3 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[301,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[311,18] cannot find symbol
+[ERROR]   symbol:   method getDayOfWeek()
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[311,57] cannot find symbol
+[ERROR]   symbol:   method getStartTime()
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[312,18] cannot find symbol
+[ERROR]   symbol:   method setSubstitute(boolean)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[313,18] cannot find symbol
+[ERROR]   symbol:   method setSubstituteFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable t of type com.faculty.faculty_management.entity.Timetable
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[315,17] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,22] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,89] cannot find symbol
+[ERROR]   symbol:   method getStartDate()
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[332,129] cannot find symbol
+[ERROR]   symbol:   method getEndDate()
+[ERROR]   location: variable leave1 of type com.faculty.faculty_management.entity.LeaveRequest
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[334,24] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[335,24] cannot find symbol
+[ERROR]   symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[336,24] cannot find symbol
+[ERROR]   symbol:   method setDate(java.time.LocalDate)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[337,24] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[338,24] cannot find symbol
+[ERROR]   symbol:   method setMarkedBy(java.lang.String)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[339,24] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.time.LocalDate)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[352,24] cannot find symbol
+[ERROR]   symbol:   method setFaculty(com.faculty.faculty_management.entity.Faculty)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[355,43] cannot find symbol
+[ERROR]   symbol:   method getFaculty()
+[ERROR]   location: variable s of type com.faculty.faculty_management.entity.Subject
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[355,73] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable f of type com.faculty.faculty_management.entity.Faculty
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[358,24] cannot find symbol
+[ERROR]   symbol:   method setSubject(com.faculty.faculty_management.entity.Subject)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[359,24] cannot find symbol
+[ERROR]   symbol:   method setDate(java.time.LocalDate)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[360,24] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[361,24] cannot find symbol
+[ERROR]   symbol:   method setMarkedBy(java.lang.String)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[362,24] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.time.LocalDate)
+[ERROR]   location: variable att of type com.faculty.faculty_management.entity.Attendance
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[367,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.faculty.faculty_management.config.DatabaseSeeder
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[383,14] cannot find symbol
+[ERROR]   symbol:   method setUser(com.faculty.faculty_management.entity.User)
+[ERROR]   location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[384,14] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[385,14] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] /Users/yallasushanthreddy/Desktop/Training/project/faculty-management/src/main/java/com/faculty/faculty_management/config/DatabaseSeeder.java:[386,14] cannot find symbol
+[ERROR]   symbol:   method setType(java.lang.String)
+[ERROR]   location: variable n of type com.faculty.faculty_management.entity.Notification
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
